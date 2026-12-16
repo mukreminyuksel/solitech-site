@@ -24,9 +24,9 @@ code{font:.9em ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:v
 .brand{display:flex;align-items:center;gap:10px;color:var(--tx)}
 .brand:hover{text-decoration:none}
 .brand img{height:34px;width:auto}
-.logo-d{display:none}
-:root[data-theme="dark"] .logo-d{display:block}:root[data-theme="dark"] .logo-l{display:none}
-@media (prefers-color-scheme:dark){:root[data-theme="auto"] .logo-d{display:block}:root[data-theme="auto"] .logo-l{display:none}}
+.brand .logo-d{display:none}
+:root[data-theme="dark"] .brand .logo-d{display:block}:root[data-theme="dark"] .brand .logo-l{display:none}
+@media (prefers-color-scheme:dark){:root[data-theme="auto"] .brand .logo-d{display:block}:root[data-theme="auto"] .brand .logo-l{display:none}}
 .brand-txt{display:flex;flex-direction:column;line-height:1.1}
 .brand-txt b{font-size:19px;letter-spacing:.2px}
 .brand-txt small{font-size:11px;color:var(--mut)}
