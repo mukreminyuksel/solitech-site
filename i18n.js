@@ -38,5 +38,4 @@ window.I18N_EN = {
   "v1.t": "Privacy first", "v1": "Documents and downloads stay on your device.",
   "v2.t": "Simple interfaces", "v2": "The same ease on phone, tablet and desktop.",
   "v3.t": "Always improving", "v3": "Products are updated regularly.",
-  "foot.logo": "Logo options"
 };
