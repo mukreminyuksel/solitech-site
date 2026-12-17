@@ -1,0 +1,13 @@
+# solitech.net alt alan adlarını projelere bağlayan Cloudflare Worker.
+# Ziyaretçi yalnız *.solitech.net adresini görür; asıl dosyalar GitHub Pages / Streamlit'te kalır.
+name = "solitech-yonlendirme"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+account_id = "b3595537f3b4b5cef9d49f1a1c499c5d"
+workers_dev = false
+
+routes = [
+  { pattern = "ilaw.solitech.net", custom_domain = true },
+  { pattern = "idil.solitech.net", custom_domain = true },
+  { pattern = "deprem.solitech.net", custom_domain = true },
+]
